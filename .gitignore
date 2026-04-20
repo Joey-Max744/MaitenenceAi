@@ -10,3 +10,8 @@ build/
 venv/
 *.log
 /tmp/
+git init
+git add .
+git commit -m "Initial MaintenanceAI build"
+git remote add origin https://github.com/YOUR_USERNAME/maintenanceai.git
+git push -u origin main
